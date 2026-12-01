@@ -11,7 +11,7 @@ overrides:
   tinypool@<2.1.2: ^2.1.2
   undici@>=7.0.0 <7.30.1: ^7.30.1
   zod@>=4.0.0 <4.6.6: ^4.6.6
-  minimatch@>=10.0.0 <11.0.1: ^11.0.1
+  minimatch@>=10.0.0 <11.0.10: ^11.0.10
 peerDependencyRules:
   allowedVersions:
     vite: '*'
