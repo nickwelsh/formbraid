@@ -19,7 +19,7 @@ overrides:
   tinypool@<2.1.2: ^2.1.2
   undici@>=7.0.0 <7.30.1: ^7.30.1
   zod@>=4.0.0 <4.6.6: ^4.6.6
-  minimatch@>=10.0.0 <11.0.10: ^11.0.10
+  minimatch@>=10.0.0 <11.0.12: ^11.0.12
 
 patchedDependencies:
   '@nickwelsh/docs-base@1.1.0': 041498279c1e2c490b3f9e3725724c4249289e6c068b1f24d48044960b8d6e9f
@@ -3374,8 +3374,8 @@ packages:
     resolution: {integrity: sha512-Cjrs+vHHQ7krLO4HYELYpYBJBuMhcnNZD/Z5z/UcQSnFqWSQY3DhtTCFalXgI1/yO1iK+YrRKK8EYkumrEopxg==}
     engines: {node: '>=22.0.0'}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
   minimizer-webpack-plugin@5.13.0:
@@ -4769,7 +4769,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@10.2.2)
-      minimatch: 11.0.10
+      minimatch: 11.0.12
     transitivePeerDependencies:
       - supports-color
 
@@ -6492,7 +6492,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.10
+      minimatch: 11.0.12
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -7625,7 +7625,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  minimatch@11.0.10:
+  minimatch@11.0.12:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
@@ -8392,7 +8392,7 @@ snapshots:
       '@gerrit0/mini-shiki': 3.23.0
       lunr: 2.3.9
       markdown-it: 14.3.3
-      minimatch: 11.0.10
+      minimatch: 11.0.12
       typescript: 6.0.3
       yaml: 2.9.1
 
